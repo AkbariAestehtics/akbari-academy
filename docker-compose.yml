@@ -1,0 +1,20 @@
+# Für Coolify: Build Pack "Docker Compose" wählen (oder "Dockerfile", siehe ANLEITUNG_DALILA.md)
+services:
+  academy:
+    build: .
+    restart: unless-stopped
+    environment:
+      - BASE_URL=${BASE_URL:-https://academy.akbari-aesthetics.de}
+      - ADMIN_NAME=${ADMIN_NAME:-Lars Olbrich}
+      - ADMIN_EMAIL=${ADMIN_EMAIL}
+      - ADMIN_PASSWORD=${ADMIN_PASSWORD}
+      - WATCH_THRESHOLD=${WATCH_THRESHOLD:-90}
+      - PASS_SCORE=${PASS_SCORE:-80}
+      - MAX_UPLOAD_MB=${MAX_UPLOAD_MB:-2048}
+      - COOKIE_SECURE=${COOKIE_SECURE:-true}
+    volumes:
+      - academy-data:/data
+    expose:
+      - "3000"
+volumes:
+  academy-data:
