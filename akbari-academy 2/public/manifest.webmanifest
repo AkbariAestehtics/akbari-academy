@@ -1,0 +1,14 @@
+{
+  "name": "akbari Academy",
+  "short_name": "Academy",
+  "description": "Schulungsplattform der Praxisklinik akbari aesthetics",
+  "start_url": "/#/",
+  "display": "standalone",
+  "background_color": "#FFF9EA",
+  "theme_color": "#5B291F",
+  "lang": "de",
+  "icons": [
+    { "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
