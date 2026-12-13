@@ -4,7 +4,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ffmpeg && rm -r
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci --omit=dev && npm cache clean --force
-COPY server.js ./
+COPY server.js sicherheit.js entschluesseln.js anmeldung-plus.js ./
 COPY public ./public
 ENV NODE_ENV=production DATA_DIR=/data PORT=3000
 RUN mkdir -p /data && chown node:node /data

@@ -12,6 +12,14 @@ services:
       - PASS_SCORE=${PASS_SCORE:-80}
       - MAX_UPLOAD_MB=${MAX_UPLOAD_MB:-2048}
       - COOKIE_SECURE=${COOKIE_SECURE:-true}
+      - DATA_KEY=${DATA_KEY:-}
+      - OFFSITE_DIR=${OFFSITE_DIR:-}
+      - OFFSITE_DAYS=${OFFSITE_DAYS:-30}
+      - SESSION_DAYS=${SESSION_DAYS:-7}
+      - ADMIN_SESSION_HOURS=${ADMIN_SESSION_HOURS:-12}
+      - INVITE_DAYS=${INVITE_DAYS:-7}
+      - TWOFA_ALL=${TWOFA_ALL:-false}
+      - TRUST_DAYS=${TRUST_DAYS:-30}
     volumes:
       - academy-data:/data
     expose:
